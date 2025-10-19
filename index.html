@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reena Azad — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --accent1: #4e89ff;
+      --accent2: #ff4ef0;
+      --text: #1b1b1b;
+      --muted: #5c5c5c;
+      --shadow: rgba(0, 0, 0, 0.1);
+    }
+
+    * {box-sizing: border-box;}
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      color: var(--text);
+      overflow-x: hidden;
+      position: relative;
+      background: linear-gradient(180deg, var(--bg) 0%, #e7ebf2 100%);
+      min-height: 100vh;
+    }
+
+    .floating-bg {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent1), var(--accent2));
+      opacity: 0.15;
+      animation: floatShapes 20s infinite ease-in-out;
+    }
+
+    @keyframes floatShapes {
+      0% {transform: translateY(0) rotate(0deg);}
+      50% {transform: translateY(-60px) rotate(180deg);}
+      100% {transform: translateY(0) rotate(360deg);}
+    }
+
+    .container {max-width: 1200px; margin: 60px auto; padding: 20px;}
+    .grid {display: grid; grid-template-columns: 340px 1fr; gap: 28px;}
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 25px var(--shadow);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {transform: translateY(-5px); box-shadow: 0 12px 30px rgba(0,0,0,0.15);}
+
+    .avatar {
+      width: 120px; height: 120px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent1), var(--accent2));
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 40px; color: white; margin: auto;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+
+    h1 {margin: 16px 0 6px; text-align: center; font-size: 26px;}
+    .role {color: var(--muted); font-size: 14px; text-align: center;}
+
+    .contact {margin-top: 20px; font-size: 14px;}
+    .contact div {margin-bottom: 8px;}
+
+    .chip {display: inline-block; padding: 8px 14px; border-radius: 30px; background: #f0f3ff; margin: 5px; font-size: 13px;}
+
+    .section h3 {font-size: 18px; color: var(--accent1); margin-bottom: 12px;}
+
+    .intro {background: linear-gradient(90deg, #e8f0ff, #fef0ff); border-radius: 12px; padding: 20px; box-shadow: 0 6px 15px rgba(0,0,0,0.05);}
+
+    .btn {display: inline-block; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: white; padding: 12px 18px; border: none; border-radius: 10px; font-weight: 600; margin: 10px 6px; cursor: pointer; transition: transform 0.2s ease; text-decoration: none;}
+    .btn:hover {transform: scale(1.05);}
+
+    .socials {text-align: center; margin-top: 10px;}
+    .socials a {font-size: 22px; margin: 0 10px; color: var(--accent1); transition: color 0.2s ease;}
+    .socials a:hover {color: var(--accent2);}
+
+    .list {padding: 10px 0;}
+    .item {margin-bottom: 10px;}
+    .item strong {color: var(--accent1);}
+
+    footer {text-align: center; margin-top: 40px; color: var(--muted); font-size: 14px;}
+
+    @media (max-width: 900px) {
+      .grid {grid-template-columns: 1fr;}
+      .avatar {margin-bottom: 20px;}
+    }
+  </style>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="floating-bg">
+    <div class="circle" style="width:180px;height:180px;top:10%;left:5%;animation-delay:0s"></div>
+    <div class="circle" style="width:250px;height:250px;top:60%;left:80%;animation-delay:3s"></div>
+    <div class="circle" style="width:150px;height:150px;top:80%;left:20%;animation-delay:5s"></div>
+    <div class="circle" style="width:300px;height:300px;top:30%;left:60%;animation-delay:2s"></div>
+  </div>
+
+  <div class="container">
+    <div class="grid">
+      <aside class="card" id="sidebar">
+        <div class="avatar">RA</div>
+        <h1>Reena Azad</h1>
+        <div class="role">Data Entry & Database Management | Senior Science Teacher</div>
+
+        <div class="contact">
+          <div><i class="fas fa-map-marker-alt"></i> Dubai, UAE</div>
+          <div><i class="fas fa-phone"></i> +971 58 637 0354</div>
+          <div><i class="fas fa-envelope"></i> Reena.azad777@gmail.com</div>
+        </div>
+
+        <div class="section">
+          <h3>Skills</h3>
+          <div>
+            <span class="chip">Data Entry</span>
+            <span class="chip">Database Management</span>
+            <span class="chip">MS Office</span>
+            <span class="chip">Excel Reports</span>
+            <span class="chip">Communication</span>
+            <span class="chip">HTML & IT Basics</span>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Certificates</h3>
+          <div>
+            <div class="item">Trade Certificate (Office, HTML & IT)</div>
+            <div class="item">A+ Certification</div>
+            <div class="item">HBL Internship</div>
+            <div class="item">Teaching Workshops</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <!-- Updated mailto and download links -->
+          <a href="mailto:Reena.azad777@gmail.com?subject=Job%20Inquiry%20from%20Portfolio&body=Hi%20Reena,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you%20regarding%20a%20job%20opportunity." class="btn">📧 Hire Me</a>
+          <a href="./Reena_CV_T.pdf" download class="btn">⬇️ Download CV</a>
+          <a href="https://www.linkedin.com/in/reena-azad" class="btn" target="_blank">🔗 LinkedIn Profile</a>
+        </div>
+
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/reena-azad" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+          <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+      </aside>
+
+      <main>
+        <div class="intro">
+          <h2>Hi, I'm Reena 👋</h2>
+          <p>I’m a professional who specializes in <strong>Data Entry Operations</strong> and <strong>Database Management</strong>. I bring over a decade of experience as a <strong>Senior Science Teacher</strong>, combining administrative excellence with teaching expertise. My focus lies in accuracy, organization, and digital record keeping.</p>
+        </div>
+
+        <section class="section">
+          <h3>Professional Experience</h3>
+          <div class="list">
+            <div class="item">
+              <strong>Senior Science Teacher — Govt. Girls High School Quetta</strong>
+              <div>May 2013 – Present</div>
+              <ul>
+                <li>Delivered engaging lessons for Grade X & XI students in Science and Mathematics.</li>
+                <li>Developed structured learning materials and evaluated student progress.</li>
+                <li>Maintained attendance, grades, and reports with precision.</li>
+                <li>Actively participated in educational improvement workshops.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h3>Education</h3>
+          <div class="list">
+            <div class="item"><strong>Master of Computer Science (MCS)</strong> — University of Baluchistan, 2009</div>
+            <div class="item"><strong>B.Sc</strong> — University of Baluchistan, 2007</div>
+            <div class="item"><strong>Intermediate (ICS)</strong> — Govt. Inter Girls College, 2004</div>
+            <div class="item"><strong>Matriculation</strong> — 2000</div>
+            <div class="item"><strong>B.Ed</strong> — 2014 | <strong>M.Ed</strong> — 2017</div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h3>Additional Achievements</h3>
+          <ul>
+            <li>Certificate of Appreciation — Quiz Competition (2005)</li>
+            <li>Trade Certificate in Office, HTML & IT — Trade Testing Board, Baluchistan (2005)</li>
+            <li>Internship — HBL Bank (2009)</li>
+            <li>Refresher Teaching Workshops (2011–2012)</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h3>Personal Strengths</h3>
+          <ul>
+            <li>Meticulous attention to detail and data accuracy</li>
+            <li>Strong multitasking and organizational skills</li>
+            <li>Effective communication and teamwork</li>
+            <li>Adaptability and problem-solving mindset</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <footer>✨ Designed & Developed by Reena Azad | Deployed on Vercel ✨</footer>
+  </div>
+
+  <script>
+    const elements = document.querySelectorAll('.card, .intro, .section');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = 1;
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, {threshold: 0.2});
+
+    elements.forEach(el => {
+      el.style.opacity = 0;
+      el.style.transform = 'translateY(30px)';
+      el.style.transition = 'all 0.6s ease-out';
+      observer.observe(el);
+    });
+
+    document.getElementById('sidebar').addEventListener('mousemove', (e) => {
+      const avatar = document.querySelector('.avatar');
+      const rect = avatar.getBoundingClientRect();
+      const x = e.clientX - rect.left - rect.width / 2;
+      const y = e.clientY - rect.top - rect.height / 2;
+      avatar.style.transform = `rotateX(${y/20}deg) rotateY(${x/20}deg)`;
+    });
+  </script>
+</body>
+</html>
