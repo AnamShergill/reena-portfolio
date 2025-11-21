@@ -27,13 +27,7 @@
       min-height: 100vh;
     }
 
-    .floating-bg {
-      position: fixed;
-      top: 0; left: 0; right: 0; bottom: 0;
-      overflow: hidden;
-      z-index: -1;
-    }
-
+    .floating-bg {position: fixed; top: 0; left: 0; right: 0; bottom: 0; overflow: hidden; z-index: -1;}
     .circle {
       position: absolute;
       border-radius: 50%;
@@ -41,11 +35,8 @@
       opacity: 0.15;
       animation: floatShapes 20s infinite ease-in-out;
     }
-
     @keyframes floatShapes {
-      0% {transform: translateY(0) rotate(0deg);}
-      50% {transform: translateY(-60px) rotate(180deg);}
-      100% {transform: translateY(0) rotate(360deg);}
+      0% {transform: translateY(0) rotate(0deg);} 50% {transform: translateY(-60px) rotate(180deg);} 100% {transform: translateY(0) rotate(360deg);}
     }
 
     .container {max-width: 1200px; margin: 60px auto; padding: 20px;}
@@ -61,13 +52,9 @@
     .card:hover {transform: translateY(-5px); box-shadow: 0 12px 30px rgba(0,0,0,0.15);}
 
     .avatar {
-      width: 120px; height: 120px; border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent1), var(--accent2));
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 700; font-size: 40px; color: white; margin: auto;
+      width: 120px; height: 120px; border-radius: 50%; background: linear-gradient(135deg, var(--accent1), var(--accent2)); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 40px; color: white; margin: auto;
       animation: float 4s ease-in-out infinite;
     }
-
     @keyframes float {0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
 
     h1 {margin: 16px 0 6px; text-align: center; font-size: 26px;}
@@ -95,10 +82,7 @@
 
     footer {text-align: center; margin-top: 40px; color: var(--muted); font-size: 14px;}
 
-    @media (max-width: 900px) {
-      .grid {grid-template-columns: 1fr;}
-      .avatar {margin-bottom: 20px;}
-    }
+    @media (max-width: 900px) {.grid {grid-template-columns: 1fr;} .avatar {margin-bottom: 20px;}}
   </style>
   <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
 </head>
@@ -115,7 +99,7 @@
       <aside class="card" id="sidebar">
         <div class="avatar">RA</div>
         <h1>Reena Azad</h1>
-        <div class="role">Data Entry & Database Management | Senior Science Teacher</div>
+        <div class="role">Data Entry & Database Management | Senior Science Teacher | EdTech Freelancer</div>
 
         <div class="contact">
           <div><i class="fas fa-map-marker-alt"></i> Dubai, UAE</div>
@@ -126,11 +110,13 @@
         <div class="section">
           <h3>Skills</h3>
           <div>
+            <span class="chip">E-learning Design</span>
+            <span class="chip">Curriculum Development</span>
+            <span class="chip">SCORM Content</span>
+            <span class="chip">EdTech Tools Training</span>
             <span class="chip">Data Entry</span>
             <span class="chip">Database Management</span>
             <span class="chip">MS Office</span>
-            <span class="chip">Excel Reports</span>
-            <span class="chip">Communication</span>
             <span class="chip">HTML & IT Basics</span>
           </div>
         </div>
@@ -146,7 +132,6 @@
         </div>
 
         <div class="section">
-          <!-- Updated mailto and download links -->
           <a href="mailto:Reena.azad777@gmail.com?subject=Job%20Inquiry%20from%20Portfolio&body=Hi%20Reena,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you%20regarding%20a%20job%20opportunity." class="btn">📧 Hire Me</a>
           <a href="./Reena_CV_T.pdf" download class="btn">⬇️ Download CV</a>
           <a href="https://www.linkedin.com/in/reena-azad" class="btn" target="_blank">🔗 LinkedIn Profile</a>
@@ -162,8 +147,23 @@
       <main>
         <div class="intro">
           <h2>Hi, I'm Reena 👋</h2>
-          <p>I’m a professional who specializes in <strong>Data Entry Operations</strong> and <strong>Database Management</strong>. I bring over a decade of experience as a <strong>Senior Science Teacher</strong>, combining administrative excellence with teaching expertise. My focus lies in accuracy, organization, and digital record keeping.</p>
+          <p>I’m a professional specializing in <strong>EdTech Development</strong>, <strong>E-learning Design</strong>, <strong>Data Entry</strong>, and <strong>Database Management</strong>. With over a decade of teaching experience, I bridge the gap between technology and education to create impactful learning solutions.</p>
         </div>
+
+        <section class="section">
+          <h3>About My EdTech Work</h3>
+          <p>As a passionate EdTech freelancer, I specialize in designing, developing, and implementing innovative digital learning solutions that make education more engaging, accessible, and effective. My work helps teachers, schools, and organizations modernize learning through technology.</p>
+          
+          <p><i>With a strong background in instructional design, e-learning development, and educational content creation, I collaborate with clients to craft interactive courses, digital curricula, and tech-driven learning strategies tailored to diverse learners.
+</i></p>
+          <ul>
+            <li><strong>E-learning Course Design:</strong> LMS-based courses, SCORM modules, interactive lessons</li>
+            <li><strong>Curriculum Development</strong> for schools and universities</li>
+            <li><strong>Educational App & Platform Consultation</strong></li>
+            <li><strong>Teacher Training on EdTech Tools</strong></li>
+            <li><strong>Content Development:</strong> videos, quizzes, worksheets, gamified learning modules</li>
+          </ul>
+        </section>
 
         <section class="section">
           <h3>Professional Experience</h3>
